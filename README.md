@@ -1,22 +1,30 @@
-# 你好，我是达蒙 👋
+# 你好，我是欧浩飞，朋友叫我达蒙 👋
 
-*I’m Daman, a video producer and editor. I build open-source tools for the parts of editing I’d rather skip.*
+**品牌内容策划 · AI 影像制作 · 开源剪辑工具**　[看作品集 ↗](https://ouhaofei.top/)
 
-我愿意花半小时想一个镜头该不该多留半秒，不太愿意花半小时找这个镜头。
+*I’m Daman, a video producer and editor based in Beijing. I build open-source tools for real-world shoots and post-production.*
 
-我学的是影视摄影与制作，拍过短视频，做过课程自动化，现在做品牌内容和 AI 影像。这里放着一些我在剪片时希望手边就有的工具。
+我毕业于中国传媒大学影视摄影与制作专业。过去三年，从短视频摄影、剪辑到品牌公关，我一直在做两件事：琢磨一个故事怎么拍才有人愿意看，也给一起做片子的人写工具。
 
-[看我拍的片子和做过的项目 ↗](https://ouhaofei.top/)
+## 从片场到品牌内容
+
+- **九号公司 · 品牌公关**　我负责安全与服务内容策划。讲骑行安全时，我把真实险情改编成 AI 萌宠短剧，第二期被公安部新闻传媒采用。讲门店服务时，我和团队把镜头对准芜湖的一线员工。由我负责策划和成片打磨的这条人物故事在《凤凰Weekly》发布，抖音单条获 **3.1 万赞**。
+- **UMU · 多语种课程制作**　做中、日、英三语课程时，我独立搭建了一套视频生产流程，把语音合成、数字人、字幕、渲染和画面质检串起来，单条课程的制作周期**缩短了 90%**。团队也腾出了时间做营销片和活动影片。
+- **十五二十 · 摄影与现场统筹**　我为「阿民和她的朋友」及矩阵账号设计镜头、灯光和演员调度，参与制作的作品中有 **20 多条获赞超过 10 万**。也为凯迪拉克、华为、理想等品牌拍过定制短片。
+
+更早些时候，我在学生短片《郊游》里担任 DIT 和剪辑。影片获得 6 项国际影展奖项，其中有一项是最佳剪辑。
 
 ## 剪辑台上的两个问题
 
+> 我愿意花半小时想一个镜头该不该多留半秒，不太愿意花半小时找这个镜头。
+
 **「这句话说完，能不能多留一会儿对方的反应？」**
 
-做多机位剪辑，第一版出来才刚开始。[resolve-editorial-pipeline](https://github.com/daman-ovo-0404/resolve-editorial-pipeline) 把实拍素材和脚本组织成一条能在 DaVinci Resolve 里继续剪的时间线。你可以换个机位，把反应镜头多留几帧，再回头和上一版比一比。
+在宁波导购大赛、杭州旗舰服务中心开业片这样的多机位项目里，光是找到另一个机位拍下的表情，就要翻大量素材。我把这套找镜头、搭粗剪的流程整理成了 [resolve-editorial-pipeline](https://github.com/daman-ovo-0404/resolve-editorial-pipeline)。它能在本地按画面内容检索素材，生成可继续编辑的 DaVinci Resolve 原生时间线。至于那个表情留几帧，剪辑师可以来回试。
 
 **「这个镜头，前面十条片子里用了几次？」**
 
-一场活动拍回来一硬盘素材，要剪成一批短片，最漂亮的几个镜头很容易被反复用到。[batch-shorts-pipeline](https://github.com/daman-ovo-0404/batch-shorts-pipeline) 用 FFmpeg 批量出片，记录每条片子用了哪些素材，方便查重、替换和重新渲染。
+一场展会拍回来一硬盘素材，最漂亮的几个镜头很容易被反复用到。[batch-shorts-pipeline](https://github.com/daman-ovo-0404/batch-shorts-pipeline) 记录每条片子用了哪些素材，按定稿文案匹配画面、对齐配音和字幕，再用 FFmpeg 批量渲染。我们在 EICMA 国际展会上用这套流程交付了 **50 条短视频**。
 
 ## 收工以后
 
