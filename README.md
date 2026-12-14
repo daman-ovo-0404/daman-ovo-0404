@@ -1,10 +1,9 @@
 # 嗨，我是达蒙 👋
 
-*I work in brand communications, tell stories, and build tools for creators.*
+*I make things.*  
+有时候是视频，有时候是工具，有时候是些奇奇怪怪的东西。
 
-我做品牌传播和内容策划，拍片子，也用 AI 和代码解决创作里反复遇到的问题。偶尔出于好奇，做点和工作无关的东西，比如一套能在 AI 对话里翻牌的塔罗工具。
-
-[作品集 · ouhaofei.top ↗](https://ouhaofei.top/)
+[看作品集 ↗](https://ouhaofei.top/)
 
 我在中国传媒大学学影视摄影与制作。读书时剪过一部短片叫《郊游》，它在巴西新视野国际电影节拿了最佳剪辑奖。
 
